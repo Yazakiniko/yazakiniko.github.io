@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nicholas Yazaki, desenvolvedor</title>
+  <meta name="description" content="Portfólio de Nicholas Yazaki, desenvolvedor full-stack com Java, Spring e React.">
+  <meta property="og:title" content="Nicholas Yazaki, desenvolvedor">
+  <meta property="og:description" content="Portfólio de Nicholas Yazaki, desenvolvedor full-stack com Java, Spring e React.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="menu" aria-label="Principal">
+    <a href="#sobre">Sobre mim</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+    <a class="whatsapp" href="https://wa.me/5511914145672" aria-label="Conversar no WhatsApp">
+      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 21l1.4-4.6A9 9 0 1 1 7.800 19.700z"/><path d="M9 7.600c-1.600 1.200-.6 3.900 1.400 5.900s4.700 3 5.900 1.400l-2-1.500-1.200.8c-1.200-.5-2.100-1.400-2.600-2.600l.8-1.200z" fill="currentColor" stroke="none"/></svg>
+    </a>
+  </nav>
+
+  <main>
+    <section id="sobre" class="conteudo apresentacao dupla">
+      <img src="img/mesa-de-trabalho.svg" width="550" height="450" alt="Ilustração de um notebook com código, ao lado de uma xícara e de um fone de ouvido">
+      <div class="texto">
+        <h1>&lt;desenvolvedor&gt;</h1>
+        <p>Meu nome é Nicholas Yazaki e sou programador full&#8209;stack, formado em Ciência da Computação. Trabalho com Java e Spring no servidor e React nas telas. Meu projeto principal é o LifeChanging, um portal em que o cliente acompanha o próprio projeto. Atendo empresas por projeto e também converso sobre vagas.</p>
+        <a class="botao" href="curriculo-nicholas-yazaki.pdf" download>Baixar currículo</a>
+      </div>
+    </section>
+
+    <section id="projetos" class="faixa">
+      <div class="conteudo projetos">
+        <h2 class="titulo">&lt;projetos&gt;</h2>
+
+        <article class="dupla">
+          <figure>
+            <img src="img/portal-projetos.svg" width="640" height="400" alt="Tela do portal com as etapas de um projeto e a lista de tarefas">
+            <figcaption>Ilustração do portal, com dados fictícios.</figcaption>
+          </figure>
+          <div class="pilha">
+            <h3>LifeChanging</h3>
+            <p>Site e portal de uma consultoria de software. O cliente acompanha o projeto, abre chamados e pede reuniões, e a equipe responde por uma área administrativa.</p>
+            <p>Está em fase final: falta concluir os pagamentos.</p>
+            <p class="tecnologias">Java, Spring, React, TypeScript, Vite</p>
+            <a class="link" href="lifechanging.html">Ver projeto</a>
+          </div>
+        </article>
+
+        <article class="dupla">
+          <pre class="codigo"><strong>GET /produtos/7</strong>
+
+{
+  "id": 7,
+  "nome": "Teclado",
+  "quantidade": 12,
+  "preco": 149.9,
+  "status": "Disponível"
+}</pre>
+          <div class="pilha">
+            <h3>API de produtos</h3>
+            <p>API para cadastrar, consultar, alterar e excluir produtos, com buscas por nome, preço, quantidade e status.</p>
+            <p>O código é separado em controller, service e repository. Também fiz duas páginas simples que usam a API pelo navegador.</p>
+            <p class="tecnologias">Java, Spring Boot, Spring Data JPA, SQLite</p>
+            <a class="link" href="https://github.com/Yazakiniko/API-Spring_Boot">Código da API de produtos</a>
+          </div>
+        </article>
+
+        <article class="dupla">
+          <pre class="codigo terminal"><strong>Digite nome da Cidade: São Paulo</strong>
+
+Informacoes Meteorologicas para São Paulo , Brazil
+Temperatura Atual: 24.0ºC
+Sensação Termica: 25.1ºC
+Condição do Tempo: Partly cloudy
+Umidade: 68%
+Velocidade do Vento: 11.2km/h
+Pressão Atmosferica: 1016.0mb</pre>
+          <div class="pilha">
+            <h3>Clima em tempo real</h3>
+            <p>Programa de terminal que recebe o nome de uma cidade e mostra o tempo naquele momento: temperatura, umidade, vento e pressão.</p>
+            <p>Os dados vêm da WeatherAPI. A chave de acesso fica em um arquivo separado, fora do código.</p>
+            <p class="tecnologias">Java, HttpClient, JSON, WeatherAPI</p>
+            <a class="link" href="https://github.com/Yazakiniko/ProjetoSistemaDeInformacoesClimaticasEmTempoReal">Código do programa de clima</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="conteudo formacao">
+      <h2>Formação</h2>
+      <div class="dupla">
+        <p><strong>Pós-graduação em Inteligência Artificial</strong><br>Universidade Anhembi Morumbi. Em andamento.</p>
+        <p><strong>Ciência da Computação</strong><br>Universidade Anhembi Morumbi. Concluída em 2021.</p>
+      </div>
+    </section>
+
+    <section id="contato" class="contato">
+      <div class="conteudo">
+        <h2 class="titulo">&lt;contato&gt;</h2>
+        <p>Para falar de um projeto ou de uma vaga, me chame no WhatsApp.</p>
+        <a class="botao cheio" href="https://wa.me/5511914145672">Chamar no WhatsApp</a>
+        <p>(11) 91414-5672</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

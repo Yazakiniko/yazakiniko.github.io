@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LifeChanging, projeto de Nicholas Yazaki</title>
+  <meta name="description" content="Site e portal do cliente de uma consultoria de software, feito com Java, Spring e React.">
+  <meta property="og:title" content="LifeChanging, projeto de Nicholas Yazaki">
+  <meta property="og:description" content="Site e portal do cliente de uma consultoria de software, feito com Java, Spring e React.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="menu" aria-label="Principal">
+    <a href="index.html">Voltar ao portfólio</a>
+    <a class="whatsapp" href="https://wa.me/5511914145672" aria-label="Conversar no WhatsApp">
+      <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 21l1.4-4.6A9 9 0 1 1 7.800 19.700z"/><path d="M9 7.600c-1.600 1.200-.6 3.900 1.400 5.900s4.700 3 5.900 1.400l-2-1.500-1.200.8c-1.200-.5-2.100-1.400-2.600-2.600l.8-1.200z" fill="currentColor" stroke="none"/></svg>
+    </a>
+  </nav>
+
+  <main>
+    <section class="conteudo dupla">
+      <figure>
+        <img src="img/portal-reunioes.svg" width="640" height="400" alt="Tela do portal em que o cliente escolhe um dia e um período para a reunião">
+        <figcaption>Ilustração do portal, com dados fictícios.</figcaption>
+      </figure>
+      <div class="pilha">
+        <h1 class="titulo">LifeChanging</h1>
+        <p>Site e portal de uma consultoria de software sob medida. O cliente acompanha o projeto, abre chamados e pede reuniões sem depender de troca de mensagens.</p>
+        <p>Desenvolvi o sistema sozinho, do banco às telas. Um amigo colaborou em partes do front.</p>
+        <p class="tecnologias">Java, Spring, React, TypeScript, Vite</p>
+        <p>Situação: em fase final. Falta concluir os pagamentos.</p>
+      </div>
+    </section>
+
+    <section class="faixa">
+      <div class="conteudo detalhes">
+        <h2>O que tem no sistema</h2>
+        <dl class="lista">
+          <div><dt>Projetos</dt><dd>O cliente vê em que etapa o projeto está e o cronograma.</dd></div>
+          <div><dt>Chamados</dt><dd>O pedido de suporte é respondido com um status e uma nota para o cliente.</dd></div>
+          <div><dt>Reuniões</dt><dd>O cliente sugere dia e período. O administrador confirma data e hora.</dd></div>
+          <div><dt>Administração</dt><dd>Área separada para cuidar de projetos, chamados, reuniões, usuários e mensagens do site.</dd></div>
+          <div><dt>Pagamentos</dt><dd>Em desenvolvimento, com PIX, cartão e boleto.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="conteudo detalhes">
+      <h2>Decisões do projeto</h2>
+      <div class="decisoes">
+        <div>
+          <h3>Suporte só para o que já pode ser testado</h3>
+          <p>O chamado abre quando o projeto está em homologação ou entregue.</p>
+        </div>
+        <div>
+          <h3>Uma conta por empresa</h3>
+          <p>Cada empresa cliente tem o seu acesso, e o administrador usa um perfil à parte.</p>
+        </div>
+        <div>
+          <h3>Mesmo visual em todas as telas</h3>
+          <p>A página inicial serve de referência para o portal e para a administração. Detalhes se repetem em tudo, como o campo de data que abre o calendário com um clique em qualquer parte.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
